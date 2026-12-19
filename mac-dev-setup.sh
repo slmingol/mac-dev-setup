@@ -339,6 +339,7 @@ BREW_CASKS=(
   #slack
   sonic-visualiser
   temurin
+  thaw
   textream
   transmit
   #vagrant # - disabling never use it (07/26/2025)
