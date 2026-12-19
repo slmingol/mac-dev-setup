@@ -328,6 +328,7 @@ BREW_CASKS=(
   macvim-app
   #milkman # - disabled 2026-11-06: Gatekeeper check failed, untrusted tap (warmuuh/milkman)
   moonlight
+  notunes
   #nomad
   openvpn-connect
   pingplotter
